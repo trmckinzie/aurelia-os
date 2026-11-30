@@ -2,11 +2,11 @@
 # regenerate requirements.txt (see the command in its header). Pins stay exact
 # so a Dependabot bump is a one-line diff.
 Jinja2==3.1.6
-PyYAML==6.0.3
+PyYAML==6.0.4
 # Allowlist HTML sanitizer for note-authored markup (engine/sanitize.py).
 # Build-time, not dev-only: the site cannot be built without it.
-nh3==0.3.7
+nh3==0.3.8
 # Server-side Markdown for essays (engine/essays.py, roadmap S15). Vetted
 # 2026-10-14: Executable Books, MIT, 4.2.0 released 2026-05-07, no open
 # advisories; verdict in the dev vault's 50_Library/Resources.md.
-markdown-it-py==4.2.0
+markdown-it-py==4.3.0
