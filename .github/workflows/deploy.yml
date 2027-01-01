@@ -84,8 +84,8 @@ jobs:
   # alongside `check` rather than gated on it, so a fork PR or a
   # --no-verify push is still scanned even though the dev root's own
   # pre-push hook (Dev Roadmap ADR-008) already runs OSV-Scanner locally.
-  # Fails on CVSS >= 7.0 and honours this repo's dated osv-scanner.toml
-  # (GHSA-vfj7-8cjw-p6xm until 2026-11-30) the same way the hook does.
+  # Fails on CVSS >= 7.0 and honours a dated osv-scanner.toml, when the repo
+  # has one, the same way the hook does (none since 2027-01-01).
   # Same osv-scanner 2.6.0 binary, pinned by checksum, and the same script
   # as file_sorter's `dependencies` job in that repo's ci.yml; lockfiles
   # are passed with -L since its directory walk missed them (2026-10-14).
