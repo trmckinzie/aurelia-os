@@ -52,6 +52,9 @@ export async function openNoteByCard(page, noteId) {
   await card.click();
   await expect(page.locator("#modal-panel")).toHaveClass(/is-open/);
   await expect(page.locator("#modal-panel")).toBeFocused();
+  // The panel fades in. Axe measures the colours on screen, so a scan taken
+  // mid-fade reads every line of text as fainter than it is.
+  await expect(page.locator("#modal-panel")).toHaveCSS("opacity", "1");
   return card;
 }
 

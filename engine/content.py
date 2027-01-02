@@ -381,7 +381,9 @@ def dim_dangling_links(html, known_ids):
             # already skips via its own blank-target_text guard, which is
             # what this count is meant to agree with (see build_all()).
             _unresolved_wikilink_targets.add(target_id)
-        return f'<span class="opacity-70 grayscale cursor-default" title="Not yet published">{label}</span>'
+        # The muted colour, not opacity: 70% opacity took body text to 4.3:1,
+        # under WCAG AA's 4.5:1, and every theme's muted colour clears it.
+        return f'<span class="text-aurelia-muted grayscale cursor-default" title="Not yet published">{label}</span>'
 
     return _WIKILINK_BUTTON_RE.sub(replace, html)
 

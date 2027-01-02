@@ -298,7 +298,7 @@ def test_dim_dangling_links_rewrites_unknown_target():
     html = process_wikilinks("See [[Some Note]] for detail")
     result = dim_dangling_links(html, known_ids=set())
     assert "data-note=" not in result
-    assert '<span class="opacity-70 grayscale cursor-default" title="Not yet published">Some Note</span>' in result
+    assert '<span class="text-aurelia-muted grayscale cursor-default" title="Not yet published">Some Note</span>' in result
 
 
 def test_dim_dangling_links_handles_mixed_known_and_unknown():
@@ -307,7 +307,7 @@ def test_dim_dangling_links_handles_mixed_known_and_unknown():
     assert 'data-note="note-real-note"' in result
     assert ">Real Note</button>" in result
     assert 'data-note="note-ghost-note"' not in result
-    assert '<span class="opacity-70 grayscale cursor-default" title="Not yet published">Ghost Note</span>' in result
+    assert '<span class="text-aurelia-muted grayscale cursor-default" title="Not yet published">Ghost Note</span>' in result
 
 
 def test_wrap_gemini_notebook_sections_wraps_each_header():

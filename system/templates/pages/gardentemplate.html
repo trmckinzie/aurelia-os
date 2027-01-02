@@ -416,9 +416,14 @@
                         All Notes
                     </button>
 
+                    {# Shown only when a published note has the type, as the Lobby's
+                       counts do: the daily logs left the Garden on 2027-01-01
+                       (docs/DECISIONS.md item 51). #}
+                    {% if 'daily-bridge' in (cards | map(attribute='type') | map('lower') | join(' ')) %}
                     <button data-action="setFilter" data-filter="daily-bridge" aria-pressed="false" class="filter-btn chip border border-aurelia-border text-aurelia-muted hover:text-aurelia-tertiary hover:border-aurelia-tertiary hover:bg-aurelia-tertiary/5">
                         Daily Logs
                     </button>
+                    {% endif %}
 
                     <button data-action="setFilter" data-filter="concept" aria-pressed="false" class="filter-btn chip border border-aurelia-border text-aurelia-muted hover:text-aurelia-primary hover:border-aurelia-primary hover:bg-aurelia-primary/5">
                         Concepts

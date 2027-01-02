@@ -27,7 +27,7 @@
 
 schema_version: 1
 title: Engineering roadmap
-updated: 2026-10-12
+updated: 2027-01-01
 repository: https://github.com/trmckinzie/aurelia-os
 
 sessions:
@@ -1256,3 +1256,40 @@ backlog:
       first, not on a fresh page. To do: find what touches that checkbox
       inside #data-storage, keep decks there from being upgraded, and add a
       browser test that fails on any policy violation.
+  - id: B24
+    title: Fix the featured projects on the About page
+    area: Content
+    status: open
+    detail: >-
+      Found 2027-01-01. Three of the six projects in profile.json (Claude Docs
+      MCP Server, PDF Chunker, File Sorter) link to repositories that are no
+      longer public, so a visitor gets a 404, and Agent Mission Control is
+      still marked a prototype though it is archived. Travis said on 2026-11-21
+      to keep the projects for now and that he will add more. Proposed: keep
+      every card, drop the three links, correct the one status.
+  - id: B25
+    title: Plan the third roadmap around Aurelia as a study tool
+    area: Content
+    status: open
+    detail: >-
+      Travis's direction on 2027-01-01: use the site more as a study tool in
+      his own day-to-day studying, and keep it simple. He writes by hand and
+      works the pages through with Claude outside this repo; ideas worth
+      keeping become Garden notes, which the study layer then helps him
+      review. Nothing is designed yet. He is talking it through first and
+      brings back a short brief, and the sessions are planned from that.
+      Related: the note reader's readability, B22 and B23.
+    decision: >-
+      What the study tool should do for him that it does not do now, and how a
+      finished idea gets from his own notes into the Garden with the least
+      effort.
+  - id: B26
+    title: Clear the last traces of public daily logs
+    area: Content
+    status: open
+    detail: >-
+      Follows docs/DECISIONS.md item 51. The daily log template in
+      vault/90_SYSTEM/92_Templates still invites a new log into the public
+      folder, the Active Recall note still describes daily logs to readers, and
+      CLAUDE.md's content model still lists the type. The first two are vault
+      edits and need Travis's one-time override.

@@ -3,7 +3,7 @@
 This repo (still named `aurelia-os` on GitHub, its original codename) is the generator behind
 Travis R. McKinzie's professional site and working notebook: a personal static-site generator that
 turns an [Obsidian](https://obsidian.md) vault into a published digital garden / working notebook —
-atomic notes (concepts, sources, authors, disciplines, daily logs, Gemini Notebook syntheses, deep
+atomic notes (concepts, sources, authors, disciplines, Gemini Notebook syntheses, deep
 dives) linked the way a Zettelkasten links, rendered, styled, and published as a real website with
 the link graph itself made visible and navigable.
 
