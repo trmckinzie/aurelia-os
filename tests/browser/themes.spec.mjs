@@ -39,6 +39,13 @@ test("choosing the dark theme applies it and survives a reload", async ({ page }
   await page.locator('#theme-menu button[data-theme="cyber-prime"]').click();
   await expect(page.locator("html")).toHaveAttribute("data-theme", "cyber-prime");
   expect(await page.evaluate(() => localStorage.getItem("aurelia_theme"))).toBe("cyber-prime");
+  // The new theme starts loading its own fonts; reloading before they arrive
+  // aborts them, which the guard rightly reports as failed requests (about 1
+  // run in 12 before this wait). The layout read is what starts the loads.
+  await page.evaluate(async () => {
+    void document.body.offsetHeight;
+    await document.fonts.ready;
+  });
   await page.reload();
   await expect(page.locator("html")).toHaveAttribute("data-theme", "cyber-prime");
   await page.locator("#theme-menu-btn").click();
