@@ -26,7 +26,7 @@ Every session of the second roadmap is done: S13, the last, merged on 2026-11-15
 
 ## Harden
 - [x] `npm audit --omit=dev` is 0, and pip-audit finds nothing in `requirements.txt` (2026-10-09)
-- [ ] Dev-only npm advisories (Playwright/Tailwind toolchain): S12 cleared them at merge (2026-10-14), but new ones can surface after a session closes one — `npm audit` showed 4 high again by 2026-10-14, via the `@tailwindcss/cli` toolchain (`braces`/`micromatch`/`@parcel/watcher`). Review when the repo resumes, or if Dependabot's pull requests land first (due 2026-11-30)
+- [x] Dev-only npm advisories (Playwright/Tailwind toolchain): S12 cleared them at merge (2026-10-14), but new ones can surface after a session closes one — `npm audit` showed 4 high again by 2026-10-14, via the `@tailwindcss/cli` toolchain (`braces`/`micromatch`/`@parcel/watcher`). Cleared again 2027-01-01 (#85): `npm audit` is 0, dev tools included.
 
 ## First Done line, met 2026-10-09
 - [x] B04 keep every Garden note in the page and watch its size against a 1 MB threshold (2026-10-09)
