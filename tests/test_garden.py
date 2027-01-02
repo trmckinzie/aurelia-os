@@ -549,3 +549,15 @@ def test_what_a_classic_script_expects_on_window_is_not_a_module_export():
     for name in ("announce", "isTypingTarget"):
         assert not re.search(rf"export (function|const|let) {name}\b", garden_script()), (
             f"{name} is defined in a module again; flashcards.js cannot reach it there")
+
+
+def test_daily_logs_filter_appears_only_when_a_daily_log_is_published():
+    # The daily logs left the Garden on 2027-01-01 (docs/DECISIONS.md item 51).
+    # A filter that can only ever return nothing is a dead control, so it goes
+    # with them and comes back by itself if a log is ever published again.
+    without = render_garden(cards=[make_card(note_type="CONCEPT")])
+    assert 'data-filter="daily-bridge"' not in without
+    assert 'data-filter="concept"' in without
+
+    with_log = render_garden(cards=[make_card(note_type="CONCEPT"), make_card("note-2026-02-12", "2026-02-12", "DAILY-BRIDGE")])
+    assert 'data-filter="daily-bridge"' in with_log

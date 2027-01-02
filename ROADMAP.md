@@ -35,4 +35,6 @@ Every session of the second roadmap is done: S13, the last, merged on 2026-11-15
 - [x] B02 replace the inline `onclick` handlers with delegated listeners, then add a Content-Security-Policy (2026-10-09)
 
 ## Parked
-- [ ] The rest of the backlog in `docs/roadmap.yaml` (B03, B10 waits on the About interview file, B13–B18, B20, B21 analytics, B22 essays in Garden backlinks), plus the content work in the vault note (note-reader readability, `Contrasts With`)
+- [ ] B25 plan the third roadmap around Aurelia as a study tool, from a brief Travis is talking through first
+- [ ] B24 fix the featured projects on the About page: three dead links and one out-of-date status
+- [ ] The rest of the backlog in `docs/roadmap.yaml` (B03, B13–B18, B20, B21 analytics, B22 essays in Garden backlinks, B23, B26), plus the content work in the vault note (note-reader readability, `Contrasts With`)

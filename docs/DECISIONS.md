@@ -1303,6 +1303,21 @@ knowing so you don't "fix" something that was a deliberate decision:
     - **What was left alone:** `review.js`, `flashcards.js` and `utils.js` stay classic scripts
       (the Lobby loads two of them too), and the Lobby's and essay page's inline scripts stay
       inline. Known gaps, below.
+51. **Daily logs left the public Garden (2027-01-01).** Travis's call: the site is the finished
+    side of his work, and a daily log is for thinking, so it is kept somewhere private. All 63
+    (61 of them published) came out of the Garden's Daily Bridge folder under a one-time vault
+    override, after a copy was checked against the originals word for word. No other note linked
+    to one. The published Garden went from 257 notes to 196.
+    - **Git history was not rewritten**, by Travis's decision.
+    - **New logs do not belong in `vault/`**, whatever their `publish:` value, because the whole
+      folder is public. An idea from a log worth sharing becomes a Garden note or an essay.
+    - **The engine still supports the type** (`daily-bridge`), and so does the schema check.
+      Only the Garden's "Daily Logs" filter changed: it now shows only when a published note has
+      the type, as the Lobby's counts already did.
+    - **One contrast fix came with it.** The reader's accessibility tests open the first suitable
+      note, and with the logs gone that note mentions others not yet published. Those mentions
+      were drawn at 70% opacity, 4.3:1, below the 4.5:1 minimum. `engine/content.py` now gives
+      them the theme's muted colour instead.
 
 - **Card HTML is still built via Python f-strings**, not Jinja2 macros, even though Jinja is the
   templating engine for everything else. This was considered and explicitly deferred as
